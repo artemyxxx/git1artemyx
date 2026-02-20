@@ -20,4 +20,10 @@
         android:layout_height="wrap_content"
         android:text="CheckBox" />
 
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="217dp"
+        app:srcCompat="@drawable/ic_launcher_foreground" />
+
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
